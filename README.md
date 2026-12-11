@@ -1,8 +1,8 @@
 # Project X Launcher
 
-Builds of the Project X launcher. This repository holds no source, only
-releases, so the downloads stay publicly reachable while the engine stays
-private.
+Release builds of the Project X launcher for RuneScape 3. The source is in
+[iEasyScript/engine](https://github.com/iEasyScript/engine); this repository
+only carries the downloads, so the links below stay stable across versions.
 
 ## Download
 
@@ -10,7 +10,7 @@ Always-current links, which keep working across versions:
 
 | Platform | Link |
 |---|---|
-| Windows (x86-64) | [project-x-launcher-windows-x86_64.zip](https://github.com/iEasyScript/launcher/releases/latest/download/project-x-launcher-windows-x86_64.zip) |
+| Windows (x86-64) | [project-x-launcher-windows-x86_64.exe](https://github.com/iEasyScript/launcher/releases/latest/download/project-x-launcher-windows-x86_64.exe) |
 | Linux (x86-64) | [project-x-launcher-linux-x86_64.tar.gz](https://github.com/iEasyScript/launcher/releases/latest/download/project-x-launcher-linux-x86_64.tar.gz) |
 
 Or browse [all releases](https://github.com/iEasyScript/launcher/releases).
@@ -18,20 +18,28 @@ Or browse [all releases](https://github.com/iEasyScript/launcher/releases).
 Every asset ships with a `.sha256` beside it. To check a download:
 
 ```bash
-sha256sum -c project-x-launcher-windows-x86_64-1.0.0.zip.sha256
+sha256sum -c project-x-launcher-windows-x86_64.exe.sha256
 ```
 
 ## Running it
 
-Unzip and run the launcher. It signs you in through Jagex's own login page, so
-your password goes to Jagex rather than to this program, which only receives
-tokens. It then downloads the game client and can install scripts from its
-Plugins tab.
+On Windows, run the `.exe`; on Linux, extract the archive and run
+`project-x-launcher`. The launcher keeps itself and the engine up to date.
 
-Scripts come from two public repositories:
-[official-scripts](https://github.com/iEasyScript/official-scripts) and
-[community-scripts](https://github.com/iEasyScript/community-scripts). Writing
-your own starts at [script-api](https://github.com/iEasyScript/script-api).
+- **Sign in** through Jagex's own login page. Your password goes to Jagex, not
+  to the launcher, which only receives tokens.
+- **Play** a character, or tick several and launch them one after another.
+- **Clients** shows every running game client, with Inject, Uninject and
+  Reload for the engine.
+- **Scheduler** runs script plans across your characters.
+- **Store** installs the scripts you own from the
+  [Project X store](https://xclient.dev/rs3/store), and
+  [script-api](https://github.com/iEasyScript/script-api) is where writing
+  your own starts.
+
+On Windows the launcher keeps its last five logs under
+`%APPDATA%\project-x-launcher\data\logs\`, which is the first place to look
+when something goes wrong.
 
 ## Licence
 
