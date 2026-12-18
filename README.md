@@ -1,8 +1,7 @@
 # Project X Launcher
 
-Release builds of the Project X launcher for RuneScape 3. The source is in
-[iEasyScript/engine](https://github.com/iEasyScript/engine); this repository
-only carries the downloads, so the links below stay stable across versions.
+Release builds of the Project X launcher for RuneScape 3. This repository only
+carries the downloads, so the links below stay stable across versions.
 
 ## Download
 
@@ -43,16 +42,9 @@ when something goes wrong.
 
 ## Licence
 
-The binaries released from this repository are built from the Project X engine, which derives from
-[project-undercut/engine](https://gitlab.com/project-undercut/engine) and is licensed under the
-**GNU General Public License, version 3**. The full text is in [`LICENSE`](LICENSE).
+The launcher contains code from [project-undercut/engine](https://gitlab.com/project-undercut/engine) and is licensed
+under the **GNU General Public License, version 3**. The full text is in [`LICENSE`](LICENSE). From 1.97.0, every
+release carries the launcher's source as `launcher-source.tar.gz`, beside the downloads.
 
-**Corresponding Source** for every binary released here:
-
-| Part | Source |
-|---|---|
-| engine jar, supervisor, native bootstrap, launcher | <https://github.com/iEasyScript/engine> |
-| the `re-resources` data the engine builds against | <https://github.com/iEasyScript/reclass-data> |
-
-Both are public and free to obtain from the same place as the downloads, which is how GPLv3 §6(d) asks
-for it. Release tags match the engine's, so the source for any given build is the source at that tag.
+Releases up to 1.96.0 are licensed under the GPL as a whole, engine included. Their source is free for anyone who asks:
+tell us the version on [Discord](https://discord.gg/UUwfkXFcub).
